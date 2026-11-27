@@ -1,0 +1,119 @@
+.category-form {
+  display: grid;
+  gap: 16px;
+}
+
+.category-form h2 {
+  margin: 0;
+  color: #24364b;
+  font-size: 1.08rem;
+}
+
+.category-form-description {
+  margin: -10px 0 2px;
+  color: #718096;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.category-form-field {
+  display: grid;
+  gap: 7px;
+  color: #34445b;
+  font-size: 0.86rem;
+  font-weight: 650;
+}
+
+.category-form-field input:not([type='color']) {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 11px;
+  border: 1px solid #dfe6ed;
+  border-radius: 9px;
+  background: #fff;
+  color: #24364b;
+  font: inherit;
+}
+
+.category-form-field input:focus {
+  border-color: #16875c;
+  outline: 3px solid rgb(22 135 92 / 13%);
+}
+
+.category-form-options {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 14px;
+}
+
+.category-form-color-control {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 9px;
+  border: 1px solid #dfe6ed;
+  border-radius: 9px;
+  color: #718096;
+  font-size: 0.8rem;
+}
+
+.category-form-color-control input[type='color'] {
+  width: 30px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.category-form-error {
+  margin: 0;
+  color: #a32119;
+  font-size: 0.84rem;
+}
+
+.category-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 9px;
+}
+
+.category-form-submit,
+.category-form-cancel {
+  min-height: 40px;
+  padding: 8px 13px;
+  border: 0;
+  border-radius: 9px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.category-form-submit {
+  background: #16875c;
+  color: #fff;
+}
+
+.category-form-submit:hover:not(:disabled) {
+  background: #116f4b;
+}
+
+.category-form-cancel {
+  border: 1px solid #dfe6ed;
+  background: #fff;
+  color: #526179;
+}
+
+.category-form-submit:disabled,
+.category-form-cancel:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+@media (max-width: 430px) {
+  .category-form-options {
+    grid-template-columns: 1fr;
+  }
+}

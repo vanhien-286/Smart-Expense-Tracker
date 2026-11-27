@@ -1,0 +1,87 @@
+
+# ===============================
+# Node.js / React / Vite
+# ===============================
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ===============================
+# ASP.NET Core / .NET
+# ===============================
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# ===============================
+# Environment variables / Secrets
+# ===============================
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+secrets.json
+
+# ===============================
+# Logs
+# ===============================
+logs/
+*.log
+
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
+*.sln.docstates
+
+# ===============================
+# Operating System
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# Temporary files
+# ===============================
+*.tmp
+*.bak
+*.temp
+# ===============================
+# Cache công cụ (frontend)
+# ===============================
+.vite/
+.eslintcache
+.parcel-cache/
+*.tgz
+
+# ===============================
+# .NET bổ sung
+# ===============================
+publish/
+*.pubxml
+*.pubxml.user
+.dotnet/
+
+# ===============================
+# Database local & file người dùng upload
+# ===============================
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+uploads/

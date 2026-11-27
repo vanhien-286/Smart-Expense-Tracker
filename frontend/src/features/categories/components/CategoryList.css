@@ -1,0 +1,141 @@
+.category-list {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.category-list-item {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eef1f4;
+}
+
+.category-list-item:last-child {
+  border-bottom: 0;
+}
+
+.category-list-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 13px;
+  font-size: 1.15rem;
+}
+
+.category-list-details {
+  display: grid;
+  min-width: 0;
+  flex: 1 1 auto;
+  gap: 4px;
+}
+
+.category-list-name {
+  overflow: hidden;
+  color: #24364b;
+  font-size: 0.92rem;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.category-list-meta {
+  color: #8793a3;
+  font-size: 0.78rem;
+}
+
+.category-list-badge {
+  flex: 0 0 auto;
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #64748b;
+  font-size: 0.74rem;
+  font-weight: 650;
+}
+
+.category-list-actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 7px;
+}
+
+.category-list-action {
+  min-height: 34px;
+  padding: 6px 10px;
+  border: 1px solid #dfe6ed;
+  border-radius: 8px;
+  background: #fff;
+  color: #34445b;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.category-list-action:hover:not(:disabled) {
+  border-color: #16875c;
+  color: #116f4b;
+}
+
+.category-list-action.danger {
+  color: #b42318;
+}
+
+.category-list-action.danger:hover:not(:disabled) {
+  border-color: #f2b8b5;
+  background: #fff5f4;
+}
+
+.category-list-action:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.category-list-empty {
+  display: grid;
+  min-height: 180px;
+  place-content: center;
+  justify-items: center;
+  gap: 8px;
+  color: #8793a3;
+  text-align: center;
+}
+
+.category-list-empty-icon {
+  font-size: 1.8rem;
+}
+
+.category-list-empty p {
+  margin: 0;
+  color: #34445b;
+  font-weight: 650;
+}
+
+.category-list-empty > span:last-child {
+  font-size: 0.85rem;
+}
+
+@media (max-width: 480px) {
+  .category-list-item {
+    gap: 9px;
+  }
+
+  .category-list-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .category-list-actions {
+    gap: 5px;
+  }
+
+  .category-list-action {
+    padding-inline: 8px;
+  }
+}

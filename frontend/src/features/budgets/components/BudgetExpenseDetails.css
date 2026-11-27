@@ -1,0 +1,57 @@
+.budget-expense-details {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #edf1f4;
+}
+
+.budget-expense-details summary {
+  color: #356ac3;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.budget-expense-details ul {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.budget-expense-details li {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.budget-expense-info {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+}
+
+.budget-expense-info strong {
+  overflow: hidden;
+  color: #34445b;
+  font-size: 0.8rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.budget-expense-info small {
+  overflow: hidden;
+  color: #8793a3;
+  font-size: 0.72rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.budget-expense-amount {
+  flex: 0 0 auto;
+  color: #24364b;
+  font-size: 0.78rem;
+  white-space: nowrap;
+}

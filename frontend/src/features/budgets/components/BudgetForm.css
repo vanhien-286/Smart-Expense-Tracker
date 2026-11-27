@@ -1,0 +1,115 @@
+.budget-form {
+  display: grid;
+  gap: 13px;
+}
+
+.budget-form h2 {
+  margin: 0;
+  font-size: 1.08rem;
+}
+
+.budget-form-description {
+  margin: -5px 0 3px;
+  color: #718096;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.budget-form label {
+  display: grid;
+  gap: 6px;
+  color: #526179;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.budget-form input,
+.budget-form select {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #dfe6ed;
+  border-radius: 8px;
+  background: #fff;
+  color: #24364b;
+  font: inherit;
+  font-weight: 500;
+}
+
+.budget-form input:disabled,
+.budget-form select:disabled {
+  background: #f4f6f8;
+  color: #8793a3;
+}
+
+.budget-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.budget-form-range {
+  display: grid;
+  grid-template-columns: 1fr 48px;
+  align-items: center;
+  gap: 8px;
+}
+
+.budget-form-range input {
+  min-height: 0;
+  padding: 0;
+  accent-color: #16875c;
+}
+
+.budget-form-range strong {
+  text-align: right;
+  color: #16875c;
+}
+
+.budget-form-error {
+  margin: 0;
+  padding: 9px 10px;
+  border: 1px solid #f2c7c3;
+  border-radius: 8px;
+  background: #fff5f4;
+  color: #a32119;
+  font-size: 0.82rem;
+}
+
+.budget-form-error button {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.budget-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 3px;
+}
+
+.budget-form-actions button {
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid #16875c;
+  border-radius: 8px;
+  background: #16875c;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.budget-form-actions button.secondary {
+  border-color: #dfe6ed;
+  background: #fff;
+  color: #526179;
+}
+
+.budget-form-actions button:disabled {
+  cursor: wait;
+  opacity: 0.55;
+}

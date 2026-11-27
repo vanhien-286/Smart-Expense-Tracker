@@ -1,0 +1,130 @@
+.categories-page {
+  width: min(100% - 40px, 1180px);
+  margin: 0 auto;
+  padding: 36px 0 56px;
+  color: #172b4d;
+  text-align: left;
+}
+
+.categories-page-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.categories-page-heading h1 {
+  margin: 0;
+  color: #172b4d;
+  font-size: clamp(1.7rem, 3vw, 2.15rem);
+  font-weight: 750;
+  letter-spacing: -0.035em;
+}
+
+.categories-page-heading p {
+  margin: 8px 0 0;
+  color: #718096;
+  font-size: 0.92rem;
+}
+
+.categories-count {
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: #e2f6ec;
+  color: #116f4b;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.categories-page-message {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border: 1px solid #b7ebcf;
+  border-radius: 10px;
+  background: #f0fff6;
+  color: #116f4b;
+  font-size: 0.88rem;
+}
+
+.categories-page-error {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  background: #fff1f0;
+  color: #a32119;
+  font-size: 0.88rem;
+}
+
+.categories-page-error button {
+  margin-left: 10px;
+  padding: 4px 8px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.categories-page-grid {
+  display: grid;
+  grid-template-columns: minmax(270px, 0.8fr) minmax(0, 1.4fr);
+  align-items: start;
+  gap: 18px;
+}
+
+.categories-panel {
+  min-width: 0;
+  padding: 21px;
+  border: 1px solid #e7edf2;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(22 43 77 / 4%);
+}
+
+.categories-list-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 3px;
+}
+
+.categories-list-heading h2 {
+  margin: 0;
+  color: #24364b;
+  font-size: 1.05rem;
+}
+
+.categories-list-heading span {
+  color: #8793a3;
+  font-size: 0.8rem;
+}
+
+.categories-loading,
+.categories-sign-in {
+  padding: 24px 12px;
+  color: #718096;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .categories-page-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .categories-page {
+    width: min(100% - 28px, 1180px);
+    padding-top: 25px;
+  }
+
+  .categories-panel {
+    padding: 17px;
+  }
+}
